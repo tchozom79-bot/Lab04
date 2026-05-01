@@ -1,0 +1,152 @@
+/* Typography & Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    line-height: 1.6;
+}
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+}
+/* Header Section: Menu Left, Logo Right */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background: #fff;
+}
+.nav-links a {
+    margin-right: 25px;
+    text-decoration: none;
+    color: #4a1a4c; /* Using the theme color from your images */
+    font-weight: 500;
+}
+.nav-menu a {
+    text-decoration: none;
+    color: #333;
+    margin-right: 20px;
+    font-weight: 400;
+}
+.logo img {
+    height: 50px;
+}
+/* Hero Banner */
+.hero {
+    height: 80vh;
+    background: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), url('images/2.png') center/cover;
+    background-size: cover;      
+    background-position: center;  /* Centers the image */
+    background-repeat: no-repeat; /* Prevents tiling */
+    /* Sizing */
+    width: 100%;
+    height: 70vh;                 /* Takes up 70% of the viewport height */
+    /* Layout for CTA Button */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+.cta-btn {
+    padding: 15px 30px;
+    background-color: #4a1a4c; /* Deep purple from image */
+    color: white;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: 0.3s;
+    border-radius: 50px;       /* This creates the pill shape */
+    text-transform: uppercase; /* Matches the formal style in the screenshot */
+    letter-spacing: 1px;       /* Adds a touch of elegance to the typography */
+    font-weight: 400;
+}
+/* Body Content: Grid Layout */
+.featured-collections {
+    padding: 60px 5%;
+    text-align: center;
+}
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* Desktop: 3 columns */
+    gap: 30px;
+    margin-top: 40px;
+}
+.card {
+    background: #f9f9f9;
+    padding: 20px;
+    transition: 0.3s;
+    border-radius: 50px;       /* This creates the pill shape */
+    text-transform: uppercase; /* Matches the formal style in the screenshot */
+    letter-spacing: 1px;       /* Adds a touch of elegance to the typography */
+    font-weight: 400;
+}
+.card-img {
+    height: 250px;
+    background-size: cover;
+    margin-bottom: 15px;
+}
+.card-btn {
+    padding: 15px 30px;
+    background-color:beige; /* Deep purple from image */
+    color: black;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: 0.3s;
+    border-radius: 50px;       /* This creates the pill shape */
+    text-transform: uppercase; /* Matches the formal style in the screenshot */
+    letter-spacing: 1px;       /* Adds a touch of elegance to the typography */
+    font-weight: 400;
+}
+.card-btn:hover {
+    background-color: #6a2a6c; /* Slightly lighter purple on hover */
+    transform: scale(1.05);     /* Subtle grow effect */
+}
+.cta-btn:hover {
+    background-color: #6a2a6c; /* Slightly lighter purple on hover */
+    transform: scale(1.05);     /* Subtle grow effect */
+}
+/* Footer */
+footer {
+    background: #111;
+    color: #fff;
+    padding: 40px 5%;
+    text-align: center;
+}
+.footer-links a {
+    color: #bbb;
+    margin: 0 10px;
+    text-decoration: none;
+}
+/* --- Responsive Design (Media Queries) --- */
+/* Tablet Breakpoint */
+@media (max-width: 992px) {
+    .grid-container {
+        grid-template-columns: repeat(2, 1fr); /* 2 columns for tablets */
+    }
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+}
+/* Mobile Breakpoint */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column-reverse; /* Stack logo and menu */
+    }
+    .nav-menu {
+        margin-top: 15px;
+    }
+    .grid-container {
+        grid-template-columns: 1fr; /* 1 column for mobile */
+    }
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+}
